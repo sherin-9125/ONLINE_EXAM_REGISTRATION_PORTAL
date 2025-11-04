@@ -1,0 +1,6 @@
+sherin,hjk@gmail.com,ai for beginners,aids
+Sherin Faurgana S,hjk@gmail.com,ai for beginners,null
+shameena,sham123@mail.com,oops,null
+safrin,saf@mail.com,advanced mathematics,null
+madumithra,madu@mail.com,Machine learning ,AIDS
+ishwarya,ishu@mail.com,Database basics,CSE
